@@ -1,0 +1,102 @@
+.search-card {
+    background: #fff;
+    padding: 25px 30px;
+    border-radius: 15px;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+    margin: 30px auto;
+    max-width: 1100px;
+}
+
+.search-card h3 {
+    text-align: center;
+    color: #4e73df;
+    margin-bottom: 20px;
+}
+
+.filter-form {
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    gap: 15px;
+    align-items: center;
+}
+
+.filter-form input, .filter-form select {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+}
+
+.filter-form button {
+    padding: 10px 20px;
+    background: #EEA600;
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.filter-form button:hover {
+    background: #c48900;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 30px;
+}
+
+th, td {
+    padding: 5px;
+    border: 1px solid #ddd;
+    text-align: center;
+    font-size: 12px;
+}
+
+th {
+    background-color: #4e73df;
+    color: white;
+}
+
+tr:nth-child(even) {
+    background-color: #f8f8f8;
+}
+
+.pagination {
+    margin-top: 25px;
+    text-align: center;
+}
+
+.pagination a {
+    display: inline-block;
+    margin: 0 5px;
+    padding: 8px 14px;
+    border-radius: 6px;
+    text-decoration: none;
+    background: #f1f1f1;
+    color: #333;
+    transition: 0.3s;
+}
+
+.pagination a.active {
+    background: #4e73df;
+    color: white;
+}
+
+.pagination a:hover {
+    background: #2e59d9;
+    color: white;
+}
+
+.no-data {
+    text-align: center;
+    padding: 20px;
+    font-style: italic;
+    color: #666;
+}
+
+@media (max-width: 900px) {
+    .filter-form {
+    grid-template-columns: 1fr 1fr;
+    }
+}

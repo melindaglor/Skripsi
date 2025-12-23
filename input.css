@@ -1,0 +1,97 @@
+form {
+  display: grid;
+  grid-template-columns: 200px 1fr; /* label 200px, input sisa ruang */
+  gap: 20px 25px; /* baris dan kolom */
+  align-items: center;
+  margin-top: 20px;
+  max-width: 1000px;
+}
+
+/* ====== LABEL ====== */
+form label {
+  font-weight: 500;
+  color: #333;
+  font-size: 15px;
+  text-align: right; /* label rata kanan */
+  padding-right: 10px;
+}
+
+/* ====== INPUT FIELDS ====== */
+form input[type="text"],
+form input[type="number"],
+form input[type="email"], 
+form input[type="date"],
+form select,
+form textarea {
+  width: 100%;
+  padding: 10px 14px;
+  border: 1.5px solid #ccc;
+  border-radius: 8px;
+  background: #fff;
+  font-size: 14px;
+  color: #333;
+  transition: all 0.3s ease;
+}
+
+form input:focus,
+form select:focus,
+form textarea:focus {
+  border-color: #4e73df;
+  box-shadow: 0 0 6px rgba(78,115,223,0.4);
+  outline: none;
+}
+
+/* ====== BUTTON BAR ====== */
+.form-buttons {
+  grid-column: 1 / span 2; /* tombol full lebar */
+  text-align: center;
+  margin-top: 15px;
+}
+
+form button {
+  padding: 12px 20px;
+  border: none;
+  border-radius: 8px;
+  background: #4e73df;
+  color: white;
+  font-weight: 500;
+  cursor: pointer;
+  transition: 0.3s;
+  font-size: 15px;
+}
+
+form button:hover {
+  background: #2e59d9;
+  transform: translateY(-1px);
+}
+
+/* ====== FORM CARD CONTAINER ====== */
+.form-card {
+  background: #fff;
+  border-radius: 15px;
+  padding: 40px 50px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  max-width: 800px;
+  margin: 40px auto;
+}
+
+.form-card h3 {
+  text-align: center;
+  color: #4e73df;
+  margin-bottom: 25px;
+  font-weight: 600;
+}
+
+/* ====== RESPONSIVE ====== */
+@media (max-width: 768px) {
+  form {
+    grid-template-columns: 1fr; /* jadi 1 kolom di HP */
+  }
+  form label {
+    text-align: left;
+    padding-right: 0;
+  }
+  .form-buttons {
+    grid-column: 1;
+  }
+}
